@@ -1,4 +1,4 @@
-import { GraduationCap, MapPin, Award, BookOpen, Calendar } from "lucide-react";
+import { GraduationCap, MapPin, Award, BookOpen, Calendar, CheckCircle2 } from "lucide-react";
 import { GEC, GTU } from "../assets/assets";
 
 const Education = () => {
@@ -31,12 +31,19 @@ const Education = () => {
               {/* LEFT COLUMN: Degree & Timeline */}
               <div className="lg:col-span-7 space-y-8">
                 <div className="relative">
-                  {/* Highlighting the Timeline - Clearly Visible Now */}
-                  <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/20 text-primary border border-primary/30 mb-6 shadow-[0_0_15px_rgba(32,178,166,0.2)]">
-                    <Calendar size={14} className="animate-pulse" />
-                    <span className="text-xs font-black tracking-widest uppercase">
-                      2022 — 2026 (Expected)
-                    </span>
+                  {/* Highlighting the Timeline - Completed Status */}
+                  <div className="flex items-center gap-3 flex-wrap mb-6">
+                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/20 text-primary border border-primary/30 shadow-[0_0_15px_rgba(32,178,166,0.2)]">
+                      <Calendar size={14} className="animate-pulse" />
+                      <span className="text-xs font-black tracking-widest uppercase">
+                        2022 — 2026
+                      </span>
+                    </div>
+
+                    <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-bold tracking-wider uppercase">
+                      <CheckCircle2 size={13} className="text-emerald-400" />
+                      Completed
+                    </div>
                   </div>
 
                   <h3 className="text-3xl md:text-5xl font-black text-white leading-[1.1] mb-6">
@@ -55,7 +62,7 @@ const Education = () => {
                     </div>
                     <div>
                       <h4 className="text-white font-bold text-sm group-hover:text-primary transition-colors">G.E.C. Daman</h4>
-                      <p className="text-gray-500 text-[10px] uppercase font-bold tracking-tighter">Govt. Engineering College,  Daman</p>
+                      <p className="text-gray-500 text-[10px] uppercase font-bold tracking-tighter">Govt. Engineering College, Daman</p>
                     </div>
                   </div>
 
@@ -75,16 +82,23 @@ const Education = () => {
               <div className="lg:col-span-5 flex flex-col justify-between gap-6">
                 
                 <div className="space-y-4">
-                  {/* CGPA Card - Floating Animation */}
+                  {/* CGPA & CPI Dual Card - Floating Animation */}
                   <div className="bg-white/[0.03] p-6 rounded-3xl border border-white/5 animate-float shadow-xl relative overflow-hidden group">
                     <div className="absolute top-0 right-0 w-24 h-24 bg-primary/5 rounded-full -mr-10 -mt-10 blur-2xl" />
                     <div className="flex items-center gap-5">
-                      <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary border border-primary/20 shadow-[0_0_20px_rgba(32,178,166,0.1)]">
+                      <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary border border-primary/20 shadow-[0_0_20px_rgba(32,178,166,0.1)] shrink-0">
                         <Award size={28} />
                       </div>
-                      <div>
-                        <p className="text-xs text-gray-500 font-black uppercase tracking-[0.2em] mb-1">Current CGPA</p>
-                        <p className="text-3xl font-black text-white tracking-tight">7.26 <span className="text-sm text-gray-500 font-medium">/ 10.0</span></p>
+                      <div className="flex items-center gap-6 w-full">
+                        <div>
+                          <p className="text-xs text-gray-500 font-black uppercase tracking-[0.2em] mb-1">CGPA</p>
+                          <p className="text-2xl font-black text-white tracking-tight">7.66 <span className="text-xs text-gray-500 font-medium">/ 10</span></p>
+                        </div>
+                        <div className="h-8 w-[1px] bg-white/10" />
+                        <div>
+                          <p className="text-xs text-gray-500 font-black uppercase tracking-[0.2em] mb-1">CPI</p>
+                          <p className="text-2xl font-black text-white tracking-tight">7.62 <span className="text-xs text-gray-500 font-medium">/ 10</span></p>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -105,7 +119,7 @@ const Education = () => {
                 <div className="bg-primary/5 p-6 rounded-[2rem] border border-primary/20 relative group hover:bg-primary/10 transition-all duration-500 animate-fade-in animation-delay-600">
                   <BookOpen className="text-primary absolute top-4 right-4 animate-pulse" size={20} />
                   <p className="text-gray-300 leading-relaxed text-sm md:text-base">
-                    Focusing on <span className="text-white font-bold">DSA, DBMS, and Algorithms.</span> I actively apply my knowledge to build scalable <span className="text-white italic underline decoration-primary decoration-2 underline-offset-4">MERN Stack</span> applications.
+                    Focused on <span className="text-white font-bold">DSA, DBMS, and Algorithms.</span> I actively apply my knowledge to build scalable <span className="text-white italic underline decoration-primary decoration-2 underline-offset-4">MERN Stack</span> applications.
                   </p>
                 </div>
               </div>
