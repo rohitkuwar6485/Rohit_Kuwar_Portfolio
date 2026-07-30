@@ -8,6 +8,7 @@ import RohitLogo from "./RohitPhoto.png";
 import GEC from "./GEC.png";
 import GTU from "./GTU.png";
 import RohitResume from "./Rohit_Kuwar_Resume.pdf";
+import internshipCertificate from "./Internship_Completion_Micro.pdf";
 
 export {
     HeroBack,
@@ -19,5 +20,6 @@ export {
     RohitLogo,
     GEC,
     GTU,
-    RohitResume
+    RohitResume,
+    internshipCertificate,
 };
