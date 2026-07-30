@@ -271,10 +271,10 @@ const Experience = () => {
         </motion.div>
       </div>
 
-      {/* Modern Protected View-Only Certificate Modal with Scroll Support */}
+      {/* Modern Protected View-Only Certificate Modal with High Z-Index & Mobile Support */}
       <AnimatePresence>
         {activeCert && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 md:p-8">
+          <div className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-6 md:p-8 pt-16 sm:pt-6">
             {/* Dark Glass Backdrop */}
             <motion.div
               initial={{ opacity: 0 }}
@@ -290,7 +290,7 @@ const Experience = () => {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.92, y: 15 }}
               transition={{ type: "spring", damping: 25, stiffness: 300 }}
-              className="relative w-full max-w-4xl h-[85vh] sm:h-[80vh] bg-zinc-950 border border-white/10 rounded-2xl shadow-2xl overflow-hidden flex flex-col z-10"
+              className="relative w-full max-w-4xl h-[80vh] max-h-[85vh] bg-zinc-950 border border-white/10 rounded-2xl shadow-2xl overflow-hidden flex flex-col z-10"
             >
               {/* Modal Header */}
               <div className="flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 border-b border-white/10 bg-zinc-900/80 shrink-0 gap-2">
@@ -302,15 +302,15 @@ const Experience = () => {
                 </div>
 
                 <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-                  <span className="text-[10px] sm:text-xs text-zinc-400 font-mono bg-zinc-800 px-2.5 py-1 rounded-full border border-white/5">
+                  <span className="text-[10px] sm:text-xs text-zinc-400 font-mono bg-zinc-800 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border border-white/5">
                     Protected View
                   </span>
                   <button
                     onClick={() => setActiveCert(null)}
                     aria-label="Close modal"
-                    className="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-400 hover:text-white transition-colors cursor-pointer"
+                    className="p-2 sm:p-1.5 rounded-lg bg-white/10 hover:bg-white/20 active:bg-white/30 text-white transition-colors cursor-pointer"
                   >
-                    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
                     </svg>
                   </button>
@@ -327,7 +327,7 @@ const Experience = () => {
                   <iframe
                     src={`${activeCert.url}#toolbar=0&navpanes=0&view=FitH`}
                     title="Certificate PDF Viewer"
-                    className="w-full h-full min-h-[500px] rounded-lg border-0"
+                    className="w-full h-full min-h-[400px] rounded-lg border-0"
                   />
                 ) : (
                   /* Protected Image Viewer - Vertically Scrollable Image View */
