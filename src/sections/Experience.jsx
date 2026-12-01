@@ -31,19 +31,37 @@ const calculateDuration = (startDateStr, endDateStr) => {
 
 const experiences = [
   {
-    company: "Microlink Infrastructure Management Pvt. Ltd.",
+    company: "Cosine Technologies LLP",
     currentCompany: true,
     progression: [
       {
-        period: "Jul 2026 — Present",
-        startDate: "Jul 2026",
+        period: "Nov 2026 — Present",
+        startDate: "Nov 2026",
         endDate: "Present",
         role: "Software Developer",
         isCurrentRole: true,
         isFullTime: true,
+        description:
+          "Build SharePoint portals for IT requests and compliance declarations using Infowise Ultimate Forms. Develop approval workflows, automate employee data lookup, and use JavaScript to validate form entries and control which fields users can edit at each stage.",
+        technologies: ["SharePoint", "Infowise Ultimate Forms", "JavaScript", "CSS", "Workflow Automation"],
+        certificateUrl: null,
+      },
+    ],
+  },
+  {
+    company: "Microlink Infrastructure Management Pvt. Ltd.",
+    currentCompany: true,
+    progression: [
+      {
+        period: "Jul 2026 — Oct 2026",
+        startDate: "Jul 2026",
+        endDate: "Oct 2026",
+        role: "Software Developer",
+        isCurrentRole: false,
+        isFullTime: true,
         description: "Leading full-stack web development, database management, and building custom portal workflows using modern MERN & relational databases.",
         technologies: ["MERN Stack", "React.js", "Node.js", "Express.js", "MySQL", "Git"],
-        certificateUrl: null, 
+        certificateUrl: null,
       },
       {
         period: "Dec 2025 — Jun 2026",
@@ -190,8 +208,8 @@ const Experience = () => {
                             <div className="absolute -left-[26px] top-1.5 flex items-center justify-center">
                               <span
                                 className={`w-3.5 h-3.5 rounded-full border-2 border-[#030303] ${roleItem.isCurrentRole
-                                    ? 'bg-emerald-400 shadow-[0_0_10px_#10b981]'
-                                    : 'bg-emerald-600/60'
+                                  ? 'bg-emerald-400 shadow-[0_0_10px_#10b981]'
+                                  : 'bg-emerald-600/60'
                                   }`}
                               />
                               {roleItem.isCurrentRole && (
@@ -318,7 +336,7 @@ const Experience = () => {
               </div>
 
               {/* Scrollable Protected Viewer Area */}
-              <div 
+              <div
                 className="flex-1 bg-zinc-900 overflow-y-auto overflow-x-hidden p-2 sm:p-4 select-none scrollbar-thin scrollbar-thumb-zinc-700"
                 onContextMenu={(e) => e.preventDefault()}
               >
@@ -331,7 +349,7 @@ const Experience = () => {
                   />
                 ) : (
                   /* Protected Image Viewer - Vertically Scrollable Image View */
-                  <div 
+                  <div
                     className="w-full min-h-full flex items-center justify-center py-2"
                     onContextMenu={(e) => e.preventDefault()}
                   >
